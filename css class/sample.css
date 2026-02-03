@@ -1,0 +1,92 @@
+.header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: #c53131;
+  margin-bottom: 30px;
+}
+
+/* Left section */
+.left {
+  display: flex;
+  flex-direction: column; /* stack logo and menu */
+}
+
+/* Logo */
+.logo {
+  width: 60px;
+  margin-bottom:20px;
+}
+
+/* Center text */
+.title {
+  flex: 1;               /* takes remaining space */
+  text-align: center;    /* centers text horizontally */
+}
+
+
+/* Hamburger */
+.menu {
+  position: relative;
+  font-size: 26px;
+  cursor: pointer;
+
+}
+
+/* Dropdown menu */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  min-width: 150px;
+}
+
+/* Dropdown links */
+.dropdown a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown a:hover {
+  background-color: #eee;
+}
+
+/* Show dropdown on hover */
+.menu:hover .dropdown {
+  display: block;
+}
+
+
+
+.games-wrapper {
+  display: flex;
+  justify-content: center; /* Centers the group of games */
+  gap: 20px;               /* Adds space between the games */
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;          /* Centers the whole container on the page */
+}
+
+.game-item {
+  flex: 1;                 /* Gives each game equal width */
+  transition: transform 0.3s ease;
+}
+
+.game-item img {
+  width: 100%;             /* Makes image fill the div */
+  height: 250px;           /* Forces a consistent height */
+  object-fit: cover;       /* Crops image to fit height without stretching */
+  border-radius: 12px;     /* Smooth rounded corners */
+  border: 3px solid #333;
+}
+
+/* Hover effect to make it feel like a button */
+.game-item:hover {
+  transform: translateY(-5px);
+  cursor: pointer;
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do Mini App | HTML_2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header id="topHeader" class="site-header">
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="brand" title="Go to Home">To-Do Mini App</a>
+
+      <a href="about.html" class="nav-link" title="Open About page">About (Relative Link)</a>
+
+      <a href="https://www.mydae.org" target="_blank" rel="noopener" title="Open MDN in a new tab">DAE Homepage</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="todoSection" class="card" data-page="todo">
+      <div class="hero" data-section="hero">
+        <img src="media/logo.png" alt="Checklist icon" width="50" height="50" />
+        <div>
+          <h1>My To-Do List</h1>
+          <p class="subtitle">Tip: <cite>Keep tasks short and clear</cite>.</p>
+          <p>Example code format: <code>tasks.push({ text: "Study", done: false })</code></p>
+        </div>
+      </div>
+
+      <form id="todoForm" action="" method="get" autocomplete="off">
+        <label for="taskInput">Task title</label>
+
+        <input
+          id="taskInput"
+          name="taskInput"
+          type="text"
+          placeholder="e.g., Finish homework"
+          maxlength="60"
+          required
+        />
+
+        <label for="taskNotes">Notes (textarea)</label>
+        <textarea id="taskNotes" name="taskNotes" rows="3" placeholder="Optional notes for this task..."></textarea>
+
+        <div class="row">
+          <label for="urgentCheck">
+            <input id="urgentCheck" name="urgentCheck" type="checkbox" value="urgentCheck" />
+            Mark as urgent
+          </label>
+        </div>
+
+        <button id="addBtn" type="submit">Add Task</button>
+        <button id="clearAllBtn" type="button">Clear All</button>
+        <button id="clearDoneBtn" type="button">Clear Done</button>
+
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+
+      <ul id="todoList" aria-label="To-do items"></ul>
+    </section>
+
+    <section id="tableSection" class="card" data-page="table">
+      <h2>Task Summary Table</h2>
+
+      <table border="1" aria-label="Task summary table">
+        <tr>
+          <td rowspan="2"><strong>Status</strong></td>
+          <td colspan="2"><strong>Counts</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Done</strong></td>
+          <td><strong>Left</strong></td>
+        </tr>
+        <tr>
+          <td>Total</td>
+          <td id="doneCount">0</td>
+          <td id="leftCount">0</td>
+        </tr>
+        <tr>
+          <td>All Tasks</td>
+          <td colspan="2" id="totalCount">0</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="mediaSection" class="card" data-page="media">
+      <h2>Media</h2>
+
+      <p>Video example:</p>
+      <video width="420" controls>
+        <source src="media/hello.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
+      <p>Audio example:</p>
+      <audio controls>
+        <source src="media/happy_birthday.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with HTML + CSS + JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Hide the checkbox */
+    input[type="checkbox"] {
+      display: none;
+    }
+
+    /* Style the "button" */
+    label {
+      display: inline-block;
+      padding: 10px 16px;
+      background-color: #007bff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Hidden text */
+    .content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      margin-top: 10px;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Show text when checked */
+    input:checked + label + .content {
+      max-height: 200px;
+    }
